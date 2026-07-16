@@ -16,7 +16,7 @@ const Footer: FC = memo(() => (
       </a>
     </div>
     <div className="mx-auto flex max-w-5xl flex-col items-center gap-y-4 text-center">
-      <p className="max-w-2xl text-sm leading-6 text-neutral-300">项目补充材料 · Demo、系统边界、负责模块与结果证据。</p>
+      <p className="max-w-2xl text-sm leading-6 text-neutral-300">项目补充材料 · Demo、系统边界、负责模块与结果细节。</p>
       <span className="text-sm text-neutral-500">© {currentYear} 张星伟 · Embodied AI / VR·XR / Unity3D</span>
     </div>
   </div>

@@ -43,8 +43,7 @@ const Hero: FC = memo(() => {
               Project Supplement Portfolio
             </p>
             <h1 className="text-balance text-5xl font-black leading-none text-white sm:text-6xl lg:text-7xl">
-              {name}
-              <span className="block text-amber-200">项目补充材料</span>
+              i am <span className="text-amber-200">{name}</span>
             </h1>
             <div className="mt-6 max-w-2xl space-y-3 text-base leading-7 text-neutral-100 sm:text-lg">{description}</div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -72,9 +71,6 @@ const Hero: FC = memo(() => {
                 <p className="mt-1 text-sm leading-5 text-neutral-100">{point.label}</p>
               </div>
             ))}
-            <div className="col-span-2 border border-white/[0.12] bg-white/[0.08] p-4 text-sm leading-6 text-neutral-100 backdrop-blur-sm">
-              这不是把简历再写一遍，而是把简历里一句话带过的工程链路、Demo 证据和优化结果展开给面试官看。
-            </div>
           </div>
         </div>
         <div className="absolute inset-x-0 bottom-5 z-30 flex justify-center">

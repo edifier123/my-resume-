@@ -34,7 +34,7 @@ const internshipEvidence = [
     role: '具身智能软件实习生',
     bullets: [
       '把 XR 手柄输入、AUBO Bridge、Tool IO 采摘夹爪和 episode 采集拆成可独立运行的工程链路。',
-      '展示真实遥操 Demo、数据采集边界、watchdog/safety guard 和双相机状态对齐证据。',
+      '展示真实遥操 Demo、数据采集边界、watchdog/safety guard 和双相机状态对齐细节。',
       '重点呈现从“能动”推进到“可稳定联调、可采集、可诊断”的工程化过程。',
     ],
   },
@@ -45,7 +45,7 @@ const internshipEvidence = [
     role: 'Software & AI Intern',
     bullets: [
       '覆盖 Vue3 数据平台、Unity Meta Quest 遥操前端、ROS2/GenesisCore 控制链路联调。',
-      '精细化插入是重点证据：从十几/二十次才可能成功一次，调到每次可稳定成功。',
+      '精细化插入是重点细节：从十几/二十次才可能成功一次，调到每次可稳定成功。',
       '呈现 GenesisCore、EMDMP、Unity VR 文档链路对应的系统边界和可复用沉淀。',
     ],
   },
@@ -57,14 +57,14 @@ const Portfolio: FC = memo(() => {
       <div className="flex flex-col gap-y-12">
         <div className="grid gap-6 lg:grid-cols-[0.78fr_1.22fr] lg:items-end">
           <div>
-            <p className="text-sm font-black uppercase text-amber-700">Project Evidence</p>
+            <p className="text-sm font-black uppercase text-amber-700">Project Details</p>
             <h2 className="mt-3 max-w-xl text-4xl font-black leading-tight text-neutral-950 text-balance sm:text-5xl">
-              实习经历与项目 Demo 证据
+              实习经历与项目 Demo 细节
             </h2>
           </div>
           <div className="space-y-4 text-base leading-7 text-neutral-700">
             <p>
-              2 段实习、5 个项目、5 个 Demo 视频；按系统边界、负责模块、结果证据和扩展方向展示。
+              2 段实习、5 个项目、5 个 Demo 视频；按系统边界、负责模块、结果细节和扩展方向展示。
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
@@ -88,7 +88,7 @@ const Portfolio: FC = memo(() => {
             <div>
               <p className="text-sm font-black uppercase text-amber-700">Internship Context</p>
               <h3 className="mt-2 text-2xl font-black leading-tight text-neutral-950 text-balance sm:text-3xl" id="internships-heading">
-                实习经历与项目证据对应关系
+                实习经历与项目细节对应关系
               </h3>
             </div>
             <p className="max-w-xl text-sm leading-6 text-neutral-700">
@@ -189,7 +189,7 @@ const ProjectCase: FC<{item: PortfolioItem; index: number}> = memo(({item, index
         <div className="grid min-w-0 gap-4 md:grid-cols-2 xl:grid-cols-4">
           <ProjectList title="系统边界" values={architecture} />
           <ProjectList title="负责模块" values={details} />
-          <ProjectList title="结果与证据" values={highlights} />
+          <ProjectList title="结果细节" values={highlights} />
           <ProjectList title="可扩展方向" values={improvements} />
         </div>
       </div>

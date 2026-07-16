@@ -69,7 +69,7 @@ export const heroData: Hero = {
       <p>
         方向集中在{' '}
         <strong className="font-semibold text-white">Embodied AI / XR Teleoperation / Unity 工业仿真</strong>
-        ：覆盖手柄输入、机器人控制、数据采集、三维仿真和可视化评估，以下内容以 Demo、系统边界、负责模块和结果证据为主。
+        ：覆盖手柄输入、机器人控制、数据采集、三维仿真和可视化评估，以下内容以 Demo、系统边界、负责模块和结果细节为主。
       </p>
     </>
   ),
@@ -82,7 +82,7 @@ export const heroData: Hero = {
     },
     {
       href: `#${SectionId.Portfolio}`,
-      text: '项目证据',
+      text: '项目细节',
       primary: false,
     },
   ],
@@ -276,10 +276,10 @@ export const portfolioItems: PortfolioItem[] = [
   {
     title: 'IndustrialNext 工业机器人数据平台与 VR 遥操作系统',
     description:
-      '参与 IndustrialNext 工业机器人数据平台与 VR 遥操作系统建设，负责 Vue3 数据平台前端、Unity Meta Quest 遥操作端及 ROS2 控制链路联调。完成工业数据平台 UI 重构、主题规范落地、数据管理与仪表盘页面开发，并实现 VR 手柄到 Aubo 机械臂的坐标映射、TCP 控制发送、reset 与夹爪/吸嘴控制。精细化插入 demo 是这个实习最适合展开的证据：从十几/二十次尝试才可能成功一次，优化到现场每次可稳定插入。',
+      '参与 IndustrialNext 工业机器人数据平台与 VR 遥操作系统建设，负责 Vue3 数据平台前端、Unity Meta Quest 遥操作端及 ROS2 控制链路联调。完成工业数据平台 UI 重构、主题规范落地、数据管理与仪表盘页面开发，并实现 VR 手柄到 Aubo 机械臂的坐标映射、TCP 控制发送、reset 与夹爪/吸嘴控制。精细化插入 demo 是这个实习最适合展开的细节：从十几/二十次尝试才可能成功一次，优化到现场每次可稳定插入。',
     url: '#contact',
     image: industrialNextDemoImage,
-    videoSrc: '/assets/projects/industrialnext-stable-insertion-demo.mp4',
+    videoSrc: '/assets/projects/industrialnext-stable-insertion-demo-20260302.mp4?v=20260302',
     proofImage: '/assets/projects/industrialnext-precision-insertion-proof.jpg',
     proofLabel: '精细化插入 Demo 截图：从反复试错到现场稳定复现',
     tags: ['Vue3', 'TypeScript', 'Unity', 'C#', 'Meta Quest', 'Oculus SDK', 'TCP Socket', 'ROS2', 'Aubo', 'RealSense'],
@@ -340,7 +340,7 @@ export const portfolioItems: PortfolioItem[] = [
     ],
     improvements: [
       '可建立离线评测集：按“正常巡检/异常处置/高压指令/多人重叠”分场景统计 ASR CER、SER F1、声纹 EER、端到端延迟 P95。',
-      '将语音、环境、心率、视觉等指标统一到人员级风险解释卡片，展示触发证据、原始转写、环境上下文和模型置信度。',
+      '将语音、环境、心率、视觉等指标统一到人员级风险解释卡片，展示触发细节、原始转写、环境上下文和模型置信度。',
       '进一步优化现场部署：增加麦克风健康检查、串口自动重连、异常数据回放与一键导出，提升工程交付稳定性。',
     ],
   },
