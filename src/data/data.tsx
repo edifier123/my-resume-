@@ -64,12 +64,12 @@ export const heroData: Hero = {
   description: (
     <>
       <p>
-        这页是放在简历后面的项目补充链接：少写教育和经历，多展示真实工程链路、Demo 证据、关键指标和我具体负责的部分。
+        北京科技大学物流工程硕士，项目方向聚焦具身智能数据采集、XR/VR 遥操作、Unity 工业仿真与人因工程评估。
       </p>
       <p>
         方向集中在{' '}
         <strong className="font-semibold text-white">Embodied AI / XR Teleoperation / Unity 工业仿真</strong>
-        ：从手柄输入、机器人控制、数据采集到可视化评估，尽量把“做过项目”讲成“能落地的系统”。
+        ：覆盖手柄输入、机器人控制、数据采集、三维仿真和可视化评估，以下内容以 Demo、系统边界、负责模块和结果证据为主。
       </p>
     </>
   ),
@@ -82,7 +82,7 @@ export const heroData: Hero = {
     },
     {
       href: `#${SectionId.Portfolio}`,
-      text: '看项目补充',
+      text: '项目证据',
       primary: false,
     },
   ],
@@ -94,7 +94,7 @@ export const heroData: Hero = {
 export const aboutData: About = {
   profileImageSrc: profilepic,
   description:
-    '我目前围绕具身智能、人机交互与工业仿真方向做工程落地：从 Unity/OpenXR 前端遥操作、UDP/TCP 通信链路、AUBO 真机与仿真联调，到 episode 数据采集、LeRobot 格式转换和质量评估流水线；同时沉淀核电控制室、家电人体工效、外骨骼可视化等多类 Unity 工业仿真项目经验。',
+    '围绕具身智能、人机交互与工业仿真方向进行工程落地：从 Unity/OpenXR 前端遥操作、UDP/TCP 通信链路、AUBO 真机与仿真联调，到 episode 数据采集、LeRobot 格式转换和质量评估流水线；同时沉淀核电控制室、家电人体工效、外骨骼可视化等多类 Unity 工业仿真项目经验。',
   aboutItems: [
     {label: 'Location', text: '山西阳泉 / 北京', Icon: MapIcon},
     {label: 'Age', text: '25', Icon: CalendarIcon},
@@ -279,7 +279,7 @@ export const portfolioItems: PortfolioItem[] = [
       '参与 IndustrialNext 工业机器人数据平台与 VR 遥操作系统建设，负责 Vue3 数据平台前端、Unity Meta Quest 遥操作端及 ROS2 控制链路联调。完成工业数据平台 UI 重构、主题规范落地、数据管理与仪表盘页面开发，并实现 VR 手柄到 Aubo 机械臂的坐标映射、TCP 控制发送、reset 与夹爪/吸嘴控制。精细化插入 demo 是这个实习最适合展开的证据：从十几/二十次尝试才可能成功一次，优化到现场每次可稳定插入。',
     url: '#contact',
     image: industrialNextDemoImage,
-    videoSrc: '/assets/projects/industrialnext-precision-insertion-demo.mp4',
+    videoSrc: '/assets/projects/industrialnext-stable-insertion-demo.mp4',
     proofImage: '/assets/projects/industrialnext-precision-insertion-proof.jpg',
     proofLabel: '精细化插入 Demo 截图：从反复试错到现场稳定复现',
     tags: ['Vue3', 'TypeScript', 'Unity', 'C#', 'Meta Quest', 'Oculus SDK', 'TCP Socket', 'ROS2', 'Aubo', 'RealSense'],
@@ -339,7 +339,7 @@ export const portfolioItems: PortfolioItem[] = [
       '预警策略：设置 high_stress=0.85、anger=0.8、fuse_threshold=0.82，并使用 30s 升级确认、60s 降级确认、300s 告警冷却抑制误报和告警风暴。',
     ],
     improvements: [
-      '后续可补充离线评测集：按“正常巡检/异常处置/高压指令/多人重叠”分场景统计 ASR CER、SER F1、声纹 EER、端到端延迟 P95。',
+      '可建立离线评测集：按“正常巡检/异常处置/高压指令/多人重叠”分场景统计 ASR CER、SER F1、声纹 EER、端到端延迟 P95。',
       '将语音、环境、心率、视觉等指标统一到人员级风险解释卡片，展示触发证据、原始转写、环境上下文和模型置信度。',
       '进一步优化现场部署：增加麦克风健康检查、串口自动重连、异常数据回放与一键导出，提升工程交付稳定性。',
     ],
@@ -428,9 +428,9 @@ export const testimonial: TestimonialSection = {
  * Contact section
  */
 export const contact: ContactSection = {
-  headerText: '联系我',
+  headerText: '联系方式',
   description:
-    '如果你希望进一步查看项目 Demo、视频、图片或代码材料，可以先通过电话或邮箱联系我。当前网页已先按简历内容搭好首版结构，后续材料补充后可继续扩展作品集详情页。',
+    '项目 Demo、视频、图片和代码材料可通过电话或邮箱进一步沟通。',
   items: [
     {
       type: ContactType.Email,

@@ -34,8 +34,8 @@ const internshipEvidence = [
     role: '具身智能软件实习生',
     bullets: [
       '把 XR 手柄输入、AUBO Bridge、Tool IO 采摘夹爪和 episode 采集拆成可独立运行的工程链路。',
-      '补充真实遥操 Demo、数据采集边界、watchdog/safety guard 和双相机状态对齐证据。',
-      '适合面试追问：为什么从“能动”推进到“可稳定联调、可采集、可诊断”。',
+      '展示真实遥操 Demo、数据采集边界、watchdog/safety guard 和双相机状态对齐证据。',
+      '重点呈现从“能动”推进到“可稳定联调、可采集、可诊断”的工程化过程。',
     ],
   },
   {
@@ -46,7 +46,7 @@ const internshipEvidence = [
     bullets: [
       '覆盖 Vue3 数据平台、Unity Meta Quest 遥操前端、ROS2/GenesisCore 控制链路联调。',
       '精细化插入是重点证据：从十几/二十次才可能成功一次，调到每次可稳定成功。',
-      '补充 GenesisCore、EMDMP、Unity VR 文档链路对应的系统边界和可复用沉淀。',
+      '呈现 GenesisCore、EMDMP、Unity VR 文档链路对应的系统边界和可复用沉淀。',
     ],
   },
 ];
@@ -59,13 +59,12 @@ const Portfolio: FC = memo(() => {
           <div>
             <p className="text-sm font-black uppercase text-amber-700">Project Evidence</p>
             <h2 className="mt-3 max-w-xl text-4xl font-black leading-tight text-neutral-950 text-balance sm:text-5xl">
-              2 段实习 + 5 个项目，只展开简历后面真正需要补充的证据
+              实习经历与项目 Demo 证据
             </h2>
           </div>
           <div className="space-y-4 text-base leading-7 text-neutral-700">
             <p>
-              简历负责筛选关键词，这里负责回答“你到底做了什么”。页面只保留和项目理解有关的内容：实习中的系统边界、真实
-              Demo、我负责的模块、结果指标和可追问材料。
+              2 段实习、5 个项目、5 个 Demo 视频；按系统边界、负责模块、结果证据和扩展方向展示。
             </p>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
@@ -77,7 +76,7 @@ const Portfolio: FC = memo(() => {
               <a
                 className="inline-flex min-h-11 items-center justify-center gap-x-2 rounded-lg border border-neutral-300 bg-white/60 px-5 py-3 text-sm font-semibold text-neutral-950 transition-colors duration-200 hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
                 href="mailto:13044468105@163.com">
-                需要更多材料
+                联系沟通
                 <ArrowTopRightOnSquareIcon aria-hidden="true" className="h-5 w-5" />
               </a>
             </div>
@@ -89,11 +88,11 @@ const Portfolio: FC = memo(() => {
             <div>
               <p className="text-sm font-black uppercase text-amber-700">Internship Context</p>
               <h3 className="mt-2 text-2xl font-black leading-tight text-neutral-950 text-balance sm:text-3xl" id="internships-heading">
-                两段实习对应的项目证据
+                实习经历与项目证据对应关系
               </h3>
             </div>
             <p className="max-w-xl text-sm leading-6 text-neutral-700">
-              不重复教育经历，只说明这两段实习分别支撑下面哪些 Demo 和工程能力。
+              对应下方 Demo、系统链路和工程职责。
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2">
@@ -158,7 +157,7 @@ const ProjectCase: FC<{item: PortfolioItem; index: number}> = memo(({item, index
         <div className="border-b border-neutral-950/10 bg-neutral-900 p-4 text-white sm:p-5">
           <div className="relative aspect-video max-h-[520px] min-h-[190px] overflow-hidden rounded-lg border border-white/15 bg-black">
             <Image
-              alt={proofLabel ?? `${title} 补充 Demo 截图`}
+              alt={proofLabel ?? `${title} Demo 截图`}
               className="object-contain"
               fill
               sizes="(min-width: 1024px) 960px, 100vw"
@@ -169,7 +168,7 @@ const ProjectCase: FC<{item: PortfolioItem; index: number}> = memo(({item, index
         </div>
       ) : null}
 
-      <div className="grid gap-6 p-5 sm:p-7 lg:grid-cols-[0.86fr_1.14fr] lg:p-8">
+      <div className="flex flex-col gap-6 p-5 sm:p-7 lg:p-8">
         <div className="flex min-w-0 flex-col gap-y-5">
           <div>
             <h3 className="text-2xl font-black leading-tight text-neutral-950 text-balance sm:text-3xl">{title}</h3>
@@ -187,11 +186,11 @@ const ProjectCase: FC<{item: PortfolioItem; index: number}> = memo(({item, index
           ) : null}
         </div>
 
-        <div className="grid min-w-0 gap-4 sm:grid-cols-2">
+        <div className="grid min-w-0 gap-4 md:grid-cols-2 xl:grid-cols-4">
           <ProjectList title="系统边界" values={architecture} />
-          <ProjectList title="我负责的部分" values={details} />
+          <ProjectList title="负责模块" values={details} />
           <ProjectList title="结果与证据" values={highlights} />
-          <ProjectList title="后续可补充材料" values={improvements} />
+          <ProjectList title="可扩展方向" values={improvements} />
         </div>
       </div>
     </article>
