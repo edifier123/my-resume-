@@ -29,15 +29,15 @@
 html {
   -webkit-tap-highlight-color: transparent;
   scroll-behavior: smooth;
-  height: 100vh;
+  min-height: 100%;
 }
 
 body {
   position: relative;
   width: 100%;
   color: #444444;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;
-  background-color: #fafafa;
+  font-family: 'Aptos', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  background-color: #0a0e17;
 }
 
 td,
@@ -48,4 +48,94 @@ th {
 
 th {
   font-weight: 600;
+}
+
+.offer-hero__image {
+  animation: offer-drift 22s ease-in-out infinite alternate;
+  transform-origin: 58% 42%;
+}
+
+.grain-overlay {
+  opacity: 0.24;
+  mix-blend-mode: overlay;
+  background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.22) 0 1px, transparent 1px);
+  background-size: 3px 3px;
+  animation: grain-shift 1.6s steps(4) infinite;
+}
+
+.particle {
+  position: absolute;
+  width: 5px;
+  height: 18px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(251, 191, 36, 0.28));
+  border-radius: 999px;
+  box-shadow: 0 0 18px rgba(251, 191, 36, 0.68);
+  opacity: 0;
+  transform: translate3d(0, 0, 0) rotate(24deg);
+  animation: particle-fall 7s linear infinite;
+}
+
+@for $i from 1 through 18 {
+  .particle-#{$i} {
+    left: #{($i * 5.2) % 96%};
+    top: #{(($i * 13) % 70) - 18%};
+    animation-delay: #{($i * -0.46)}s;
+    animation-duration: #{5.5 + (($i % 5) * 0.85)}s;
+  }
+}
+
+@keyframes offer-drift {
+  from {
+    transform: scale(1.03) translate3d(-0.8%, 0, 0);
+  }
+
+  to {
+    transform: scale(1.09) translate3d(1.4%, -0.9%, 0);
+  }
+}
+
+@keyframes grain-shift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(6px, -4px, 0);
+  }
+}
+
+@keyframes particle-fall {
+  0% {
+    opacity: 0;
+    transform: translate3d(-18px, -8vh, 0) rotate(22deg) scale(0.72);
+  }
+
+  12% {
+    opacity: 0.78;
+  }
+
+  88% {
+    opacity: 0.72;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(58px, 118vh, 0) rotate(38deg) scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .offer-hero__image,
+  .grain-overlay,
+  .particle {
+    animation: none;
+  }
+
+  .particle {
+    display: none;
+  }
 }

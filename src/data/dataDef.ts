@@ -81,6 +81,14 @@ export interface PortfolioItem {
   description: string;
   url: string;
   image: string | StaticImageData;
+  videoSrc?: string;
+  proofImage?: string | StaticImageData;
+  proofLabel?: string;
+  tags?: string[];
+  details?: string[];
+  highlights?: string[];
+  improvements?: string[];
+  architecture?: string[];
 }
 
 /**
